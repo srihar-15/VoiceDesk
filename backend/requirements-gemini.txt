@@ -1,0 +1,2 @@
+-r requirements.txt
+livekit-plugins-google==1.9.0
